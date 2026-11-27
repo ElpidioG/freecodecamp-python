@@ -2,7 +2,9 @@
 
 My solutions and practice code from the [freeCodeCamp Python Certification](https://www.freecodecamp.org/learn/python-v9/), done alongside my Master's in Bioinformatics.
 
-## Labs
+## Completed
+
+### Labs
 
 Labs are projects I build on my own from a list of requirements, with tests to pass.
 
@@ -13,7 +15,7 @@ Labs are projects I build on my own from a list of requirements, with tests to p
 | [Number Pattern Generator](./number-pattern-generator) | Functions, `for` loops, string building, input validation |
 | [Travel Weather Planner](./travel-weather-planner) | Booleans, `if`/`elif`/`else`, boolean operators, truthy/falsy values |
 
-## Workshops
+### Workshops
 
 Workshops are guided, step-by-step builds that introduce new concepts.
 
@@ -27,11 +29,47 @@ Workshops are guided, step-by-step builds that introduce new concepts.
 | [PIN Extractor](./pin-extractor) | Nested loops, `enumerate`, `split`, lists, string building |
 | [Report Card Printer](./report-card-printer) | Data types (`str`, `bool`, `int`, `float`), `type()`, `isinstance()` |
 
+## In progress
+
+The rest of the certification, in curriculum order. Each folder is set up and gets its code as I finish it.
+
+| Project | Type | Topic |
+| --- | --- | --- |
+| [Bill Splitter](./bill-splitter) | Workshop | Numbers and math |
+| [Medical Data Validator](./medical-data-validator) | Workshop | Dictionaries and sets |
+| [User Configuration Manager](./user-configuration-manager) | Lab | Dictionaries and sets |
+| [ISBN Validator (Debugging)](./isbn-validator) | Lab | Error handling |
+| [Musical Instrument Inventory](./musical-instrument-inventory) | Workshop | Classes and objects |
+| [Planet Class](./planet-class) | Lab | Classes and objects |
+| [Email Simulator](./email-simulator) | Workshop | Classes and objects |
+| [Budget App](./budget-app) | Lab | Classes and objects |
+| [Salary Tracker](./salary-tracker) | Workshop | Object-oriented programming |
+| [Game Character Stats Tracker](./game-character-stats) | Lab | Object-oriented programming |
+| [Media Catalogue](./media-catalogue) | Workshop | Object-oriented programming |
+| [Discount Calculator (OOP)](./discount-calculator-oop) | Workshop | Object-oriented programming |
+| [Player Interface](./player-interface) | Lab | Object-oriented programming |
+| [Polygon Area Calculator](./polygon-area-calculator) | Lab | Object-oriented programming |
+| [Linked List Class](./linked-list-class) | Workshop | Linear data structures |
+| [Hash Table](./hash-table) | Lab | Linear data structures |
+| [Countup (Recursion)](./countup) | Workshop | Recursion |
+| [Range of Numbers Generator](./range-of-numbers) | Lab | Recursion |
+| [Binary Search](./binary-search) | Workshop | Algorithms |
+| [Bisection Method](./bisection-method) | Lab | Algorithms |
+| [Merge Sort](./merge-sort) | Workshop | Algorithms |
+| [Quicksort](./quicksort) | Lab | Algorithms |
+| [Selection Sort](./selection-sort) | Lab | Algorithms |
+| [Luhn Algorithm](./luhn-algorithm) | Lab | Algorithms |
+| [Tower of Hanoi](./tower-of-hanoi) | Lab | Algorithms |
+| [Shortest Path Algorithm](./shortest-path-algorithm) | Workshop | Graphs and trees |
+| [Adjacency List to Matrix Converter](./adjacency-list-to-matrix) | Lab | Graphs and trees |
+| [Breadth-First Search](./breadth-first-search) | Workshop | Graphs and trees |
+| [Depth-First Search](./depth-first-search) | Lab | Graphs and trees |
+| [N-Queens Problem](./n-queens) | Lab | Graphs and trees |
+| [Nth Fibonacci Number Calculator](./nth-fibonacci-number) | Lab | Dynamic programming |
+
 ## Topics covered
 
-Python basics, variables and data types, strings, numbers and math operations, booleans and conditionals, functions and scope, loops and sequences.
-
-More projects will be added as I work through the curriculum.
+Python basics, variables and data types, strings, numbers and math operations, booleans and conditionals, functions and scope, loops and sequences. Up next: dictionaries and sets, error handling, classes and OOP, data structures, recursion, algorithms, graphs and dynamic programming.
 
 ## Running the code
 
