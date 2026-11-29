@@ -21,10 +21,12 @@ Workshops are guided, step-by-step builds that introduce new concepts.
 
 | Project | Concepts |
 | --- | --- |
+| [Bill Splitter](./bill-splitter) | Arithmetic operators, augmented assignment, rounding, f-string formatting |
 | [Caesar Cipher](./caesar-cipher) | String slicing, `str.maketrans`/`translate`, default parameters, validation |
 | [Employee Profile Generator](./employee-profile-generator) | Strings, concatenation, `str()` conversion, f-strings, slicing |
 | [Employee Profile Validator](./employee-profile-validator) | String methods: `find`, `strip`, `title`, `lower`, `replace`, `split`, `join`, `startswith`/`endswith` |
 | [Kitchen Inventory Tracker](./kitchen-inventory-tracker) | Functions, parameters and return values, local vs. global scope |
+| [Medical Data Validator](./medical-data-validator) | Lists of dictionaries, sets, regular expressions, `**kwargs` unpacking, validation |
 | [Movie Ticket Booking Calculator](./movie-ticket-booking-calculator) | Booleans, comparison and logical operators, nested conditionals |
 | [PIN Extractor](./pin-extractor) | Nested loops, `enumerate`, `split`, lists, string building |
 | [Report Card Printer](./report-card-printer) | Data types (`str`, `bool`, `int`, `float`), `type()`, `isinstance()` |
@@ -35,8 +37,6 @@ The rest of the certification, in curriculum order. Each folder is set up and ge
 
 | Project | Type | Topic |
 | --- | --- | --- |
-| [Bill Splitter](./bill-splitter) | Workshop | Numbers and math |
-| [Medical Data Validator](./medical-data-validator) | Workshop | Dictionaries and sets |
 | [User Configuration Manager](./user-configuration-manager) | Lab | Dictionaries and sets |
 | [ISBN Validator (Debugging)](./isbn-validator) | Lab | Error handling |
 | [Musical Instrument Inventory](./musical-instrument-inventory) | Workshop | Classes and objects |
@@ -69,7 +69,7 @@ The rest of the certification, in curriculum order. Each folder is set up and ge
 
 ## Topics covered
 
-Python basics, variables and data types, strings, numbers and math operations, booleans and conditionals, functions and scope, loops and sequences. Up next: dictionaries and sets, error handling, classes and OOP, data structures, recursion, algorithms, graphs and dynamic programming.
+Python basics, variables and data types, strings, numbers and math operations, booleans and conditionals, functions and scope, loops and sequences, dictionaries and sets. Up next: error handling, classes and OOP, data structures, recursion, algorithms, graphs and dynamic programming.
 
 ## Running the code
 
