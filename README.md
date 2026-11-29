@@ -14,6 +14,7 @@ Labs are projects I build on my own from a list of requirements, with tests to p
 | [Discount Calculator](./discount-calculator) | Functions, type checking, input validation, percentages |
 | [Number Pattern Generator](./number-pattern-generator) | Functions, `for` loops, string building, input validation |
 | [Travel Weather Planner](./travel-weather-planner) | Booleans, `if`/`elif`/`else`, boolean operators, truthy/falsy values |
+| [User Configuration Manager](./user-configuration-manager) | Dictionaries, tuple unpacking, `update`/`pop`, string normalization |
 
 ### Workshops
 
@@ -37,7 +38,6 @@ The rest of the certification, in curriculum order. Each folder is set up and ge
 
 | Project | Type | Topic |
 | --- | --- | --- |
-| [User Configuration Manager](./user-configuration-manager) | Lab | Dictionaries and sets |
 | [ISBN Validator (Debugging)](./isbn-validator) | Lab | Error handling |
 | [Musical Instrument Inventory](./musical-instrument-inventory) | Workshop | Classes and objects |
 | [Planet Class](./planet-class) | Lab | Classes and objects |

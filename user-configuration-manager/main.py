@@ -1,7 +1,6 @@
 # User Configuration Manager - freeCodeCamp Python lab
 # https://www.freecodecamp.org/learn/python-v9/lab-user-configuration-manager/build-a-user-configuration-manager
 
-# TODO: paste solution here
 def  add_setting(settings_dict, key_value_tupl):
     key,value = key_value_tupl
     key = key.lower()
